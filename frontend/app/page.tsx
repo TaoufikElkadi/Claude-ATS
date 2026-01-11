@@ -218,7 +218,7 @@ export default function Home() {
           border-radius: 8px;
           font-family: 'JetBrains Mono', monospace;
           font-size: 0.95rem;
-          background: white;
+          background: var(--bg-secondary);
           color: var(--text-primary);
           transition: all 0.3s ease;
         }

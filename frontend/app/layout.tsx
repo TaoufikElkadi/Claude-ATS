@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import DarkModeToggle from '@/components/DarkModeToggle'
 import './globals.css'
 
 export const metadata: Metadata = {
@@ -17,8 +18,11 @@ export default function RootLayout({
       <body>
         <nav className="main-nav">
           <div className="nav-container">
-            <Link href="/" className="nav-link">Todos</Link>
-            <Link href="/tickets" className="nav-link">Support Tickets</Link>
+            <div className="nav-links">
+              <Link href="/" className="nav-link">Todos</Link>
+              <Link href="/tickets" className="nav-link">Support Tickets</Link>
+            </div>
+            <DarkModeToggle />
           </div>
         </nav>
         {children}
