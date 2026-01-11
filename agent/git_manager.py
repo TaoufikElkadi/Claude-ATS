@@ -30,7 +30,7 @@ class GitManager:
         clean_title = "-".join(clean_title.split())[:40]
 
         short_id = ticket_id[:8]
-        branch_name = f"feature/{clean_title}-{short_id}"
+        branch_name = f"feature/{clean_title}-{short_id}new"
 
         print(f"   🌿 Creating branch: {branch_name}")
         self.run_git_command("checkout", "main")

@@ -11,7 +11,6 @@ class GitHubPRManager:
         ## Ticket Details
         - **ID**: {ticket_id}
         - **Priority**: {priority}
-        - **Status**: {status}
         # 📝 Description
 
 {description}
