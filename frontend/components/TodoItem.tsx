@@ -36,7 +36,7 @@ export default function TodoItem({ todo, onToggle, onDelete }: TodoItemProps) {
           align-items: center;
           gap: 1rem;
           padding: 1.25rem 1.5rem;
-          background: white;
+          background: var(--bg-secondary);
           border: 1px solid var(--border);
           border-radius: 8px;
           transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
